@@ -33,9 +33,9 @@ ssh-multi.sh root@server1.example.com nonroot@server2.example.com user@192.168.0
 #### using shell expansion
 
 Connect simultaneously to 
-* www.development.example.com
-* www.staging.example.com
-* www.example.com
+* `www.development.example.com`
+* `www.staging.example.com`
+* `www.example.com`
 
 ```
 ssh-multi.sh ubuntu@www{.development,.staging,}.example.com
